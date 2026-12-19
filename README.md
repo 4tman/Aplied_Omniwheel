@@ -1,3 +1,4 @@
+<img width="2560" height="1920" alt="photo_2026-11-18_23-44-06" src="https://github.com/user-attachments/assets/ddb40ac9-3082-415c-acd9-20847fd952a3" />
 # ROS 2 Teleoperation for Omni-Wheel Robot
 
 Управление мобильным роботом на omni-колёсах с клавиатуры с помощью ROS 2.
